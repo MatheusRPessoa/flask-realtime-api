@@ -12,9 +12,9 @@ class Payment(db.Model):
     def to_dict(self):
         return {
             "id": self.id,
-            "value": str(self.value),
+            "value": self.value,
             "paid": self.paid,
             "bank_payment_id": self.bank_payment_id,
             "qr_code": self.qr_code,
-            "expiration_date": self.expiration_date.isoformat()
+            "expiration_date": self.expiration_date
         }
