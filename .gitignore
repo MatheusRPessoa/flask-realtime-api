@@ -57,3 +57,6 @@ dist/
 # Temporary files
 *.tmp
 *.bak
+
+# QR Codes gerados
+static/img/qr_code_payment_*.png
